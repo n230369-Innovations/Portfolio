@@ -1,0 +1,24 @@
+.skill-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.skill-card {
+    padding: 25px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+@media(max-width: 768px) {
+    .skill-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
