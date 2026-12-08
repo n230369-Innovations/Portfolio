@@ -16,6 +16,60 @@ const projects = [
         about: "A personal collection of original quotes, thoughts and creative wordplay, sharing reflections on life, growth, relationships and self-improvement.",
         image: "images/my-words.png",
         url: "https://my-words-38.netlify.app/"
+    },
+    {
+    title: "Guess It",
+    about: "An interactive number guessing game where players test their intuition and make guesses..",
+    image: "images/guess-it.png",
+    url: "https://guess-it-uwk0.onrender.com/"
+    },
+    {
+    title: "National Mathematics Day 2025",
+    about: "A creative website celebrating National Mathematics Day, featuring mathematical concepts, interesting facts and activities to make mathematics more engaging and enjoyable.",
+    image: "images/maths-day.png",
+    url: "https://digitaldynamic38.github.io/MathsDay2k25/"
+    },
+    {
+    title: "Ugadi Digital Celebration",
+    about: "A festive digital experience celebrating Ugadi with traditional elements, vibrant visuals and interactive features, bringing the joy of the Telugu New Year online.",
+    image: "images/ugadi.png",
+    url: "https://ugadidigital-celebration.vercel.app/"
+    },
+    {
+    title: "DateStack",
+    about: "A date-based digital tool designed to organize and manage dates with a simple, user-friendly interface, making date-related tasks easier and more convenient.",
+    image: "images/datestack.png",
+    url: "https://digitaldynamic38.github.io/DateStack/"
+    },
+    {
+    title: "Vacation VISA",
+    about: "A travel-themed website showcasing vacation destinations and visa-related information.",
+    image: "images/vacation-visa.png",
+    url: "https://digitaldynamic38.github.io/Vacation_VISA/"
+    },
+    {
+    title: "Jai Sri Ram",
+    about: "A devotional website celebrating Lord Rama with a spiritual and traditional design.",
+    image: "images/jai-sri-ram.png",
+    url: "https://digitaldynamic38.github.io/Jai-Sri-RAM/"
+    },
+    {
+    title: "ActionHub",
+    about: "Its a mini digital notes",
+    image: "images/actionhub.png",
+    url: "https://digitaldynamic38.github.io/actionHub/"
+    },
+    {
+    title: "Azadi 80",
+    about: "A digital celebration of India's freedom,learnig the meaning of 24spokes.",
+    image: "images/azadi80.png",
+    url: "https://digitaldynamic38.github.io/azadi80/"
+    },
+    {
+    title: "Nalini Mam Birthday",
+    about: "A heartfelt digital birthday surprise featuring memories, photos and wishes to express gratitude and appreciation.",
+    image: "images/nalini-mam.png",
+    url: "https://nalini-mam-2k26.netlify.app/"
     }
 ];
 
