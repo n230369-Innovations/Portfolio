@@ -51,5 +51,5 @@ window.addEventListener("load", () => {
     setTimeout(() => {
         intro.classList.add("hide");
         website.classList.add("show");
-    }, 2200);
+    }, 500);
 });
