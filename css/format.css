@@ -40,42 +40,34 @@ body.dark-mode {
     --icon-bg: #EBD6DC;
     --icon-color: #674D66;
 }
-/* Intro Screen */
 #intro {
     position: fixed;
     inset: 0;
     background: var(--bg);
     display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
-    z-index: 9999;
+    z-index: 99999;
     transition: opacity 1s ease, visibility 1s ease;
 }
 
-.heart {
-    font-size: 65px;
-    color: #A47791;
-    cursor: pointer;
-    animation: heartbeat 1.2s infinite;
+.loader-line {
+    width: 2px;
+    height: 0;
+    background: #A47791;
+    border-radius: 5px;
+    animation: growLine 2s ease forwards;
 }
 
-#intro p {
-    color: var(--content);
-    margin-top: 15px;
-    letter-spacing: 2px;
-    font-size: 13px;
+@keyframes growLine {
+    from {
+        height: 0;
+    }
+    to {
+        height: 250px;
+    }
 }
 
-/* Heart Animation */
-@keyframes heartbeat {
-    0%, 100% {
-        transform: scale(1);
-    }
-    50% {
-        transform: scale(1.2);
-    }
-}
 #website {
     opacity: 0;
     visibility: hidden;

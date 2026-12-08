@@ -44,18 +44,12 @@ document.querySelectorAll(".navcontainer a").forEach(link => {
     });
 });
 
-
-const heart = document.getElementById("openHeart");
 const intro = document.getElementById("intro");
 const website = document.getElementById("website");
 
-heart.addEventListener("click", function() {
-
-    heart.style.transform = "scale(1.5)";
-    heart.style.pointerEvents = "none";
+window.addEventListener("load", () => {
     setTimeout(() => {
         intro.classList.add("hide");
         website.classList.add("show");
-    }, 500);
-
+    }, 2200);
 });
