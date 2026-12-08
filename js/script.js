@@ -41,66 +41,26 @@ if (themeBtn) {
     });
 }
 
-
-// =====================================
-// 3. HAMBURGER MENU
-// =====================================
-
 const menuBtn = document.getElementById("menuBtn");
 const navContainer = document.getElementById("navContainer");
 
-if (menuBtn && navContainer) {
+menuBtn.addEventListener("click", function () {
 
-    menuBtn.addEventListener("click", function () {
+    navContainer.classList.toggle("active");
 
-        navContainer.classList.toggle("active");
+    const isOpen = navContainer.classList.contains("active");
 
-        if (navContainer.classList.contains("active")) {
-            menuBtn.innerText = "✕";
-            menuBtn.setAttribute("aria-expanded", "true");
-        }
-        else {
-            menuBtn.innerText = "☰";
-            menuBtn.setAttribute("aria-expanded", "false");
-        }
+    menuBtn.setAttribute("aria-expanded", isOpen);
 
+});
+
+// Close menu after clicking a link
+
+document.querySelectorAll(".navcontainer a").forEach(link => {
+
+    link.addEventListener("click", function () {
+        navContainer.classList.remove("active");
+        menuBtn.setAttribute("aria-expanded", "false");
     });
 
-
-    // Close menu after clicking a link
-
-    const navLinks = document.querySelectorAll(".navcontainer nav a");
-
-    navLinks.forEach(function (link) {
-
-        link.addEventListener("click", function () {
-
-            navContainer.classList.remove("active");
-
-            menuBtn.innerText = "☰";
-            menuBtn.setAttribute("aria-expanded", "false");
-
-        });
-
-    });
-
-
-    // Close menu when clicking outside
-
-    document.addEventListener("click", function (event) {
-
-        if (
-            !navContainer.contains(event.target) &&
-            !menuBtn.contains(event.target)
-        ) {
-
-            navContainer.classList.remove("active");
-
-            menuBtn.innerText = "☰";
-            menuBtn.setAttribute("aria-expanded", "false");
-
-        }
-
-    });
-
-}
+});
