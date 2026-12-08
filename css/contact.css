@@ -110,31 +110,22 @@
 }
 
 
-/* =========================================
-   6. SOCIAL LINKS
-========================================= */
-
-.social-links {
-    display: flex;
-    gap: 20px;
+.social a {
+    background: var(--icon-bg);
+    color: var(--icon-color);
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
     align-items: center;
-}
-
-.social-links img {
-    width: 32px;
-    height: 32px;
-    object-fit: contain;
+    font-size: 20px;
+    text-decoration: none;
     transition: 0.3s;
+     transform: translateY(-4px);
 }
 
-.social-links a:hover img {
-    transform: translateY(-4px);
-}
-
-
-/* =========================================
-   7. RESPONSIVE CONTACT
-========================================= */
+/* mbl */
 
 @media (max-width: 700px) {
 
@@ -156,10 +147,6 @@
 
 }
 
-
-/* =========================================
-   8. FOOTER
-========================================= */
 
 .footer {
     background: var(--content);
@@ -201,7 +188,7 @@
 @media (max-width: 600px) {
 
     .footer {
-        flex-direction: column;
+        flex-direction: column-reverse;
         padding: 22px 15px;
     }
 

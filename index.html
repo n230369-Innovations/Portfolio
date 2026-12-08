@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Digital Dynamic | Portfolio</title>
     <!-- CSS FILES -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="css/format.css">
     <link rel="stylesheet" href="css/eduformat.css">
     <link rel="stylesheet" href="css/skillsedu.css">
@@ -12,9 +14,12 @@
     <link rel="stylesheet" href="css/contact.css">
 </head>
 <body>
-       <!-- HEADER -->
-
-  
+    <div id="intro">
+        <div class="heart" id="openHeart">❤</div>
+        <p>Click to explore</p>
+    </div>
+<main id="website">
+       <!-- HEADER -->  
 <header id="top">
 
     <div class="headcontainer">
@@ -49,19 +54,19 @@
 
     <!-- HERO SECTION -->
 
-    <section class="hero">
+    <section class="hero" data-aos="fade-up">
 
         <div class="wish">
 
-            <div>
-                <h1>
-                    Good <span id="timewish"></span>, I am Kalpana
+            <div data-aos="fade-up">
+                <h1 id="herotxt">
+                    Good <span id="timewish"></span>, I am Kalpana..
                 </h1>
 
                 <br>
 
                 <p>
-                    I'm a fascinating Frontend Developer. <br>
+                    Welcome to my portfolio.. <br>
                     I'm the one who want to build applications that
                     <br>
                     useful to students in their daily activities.
@@ -80,7 +85,7 @@
 
         </div>
 
-        <div class="photo"></div>
+        <div class="photo" data-aos="flip-left"></div>
 
     </section>
 
@@ -89,11 +94,11 @@
 
     <section class="about" id="abt">
 
-        <h1 class="abttittle">About Me</h1>
+        <h1 class="abttittle" data-aos="flip-left">About Me</h1>
 
         <div class="abtcontainer">
 
-            <div class="abtleft">
+            <div class="abtleft"  data-aos="fade-right">
 
                 <h3>01/ Who Am I ?</h3>
 
@@ -129,7 +134,7 @@
 
             </div>
 
-            <div class="abtright">
+            <div class="abtright" data-aos="fade-left">
 
                 <h3>Things that defines me..</h3>
 
@@ -170,11 +175,11 @@
 
     <section class="edu" id="educ">
 
-        <div class="edutitle">
+        <div class="edutitle" data-aos="fade-down">
             <img src="images/edutit.png" alt="Education">
         </div>
 
-        <div class="edutable">
+        <div class="edutable" data-aos="fade-up">
 
             <table>
 
@@ -217,21 +222,21 @@
 
     <section class="skills-section" id="skills">
 
-        <div class="section-heading">
+        <div class="section-heading"  data-aos="flip-left">
             <h2>Skills <span>&</span> Tools</h2>
             <p>Technologies and platforms I work with.</p>
         </div>
 
-        <div class="skills-layout">
+        <div class="skills-layout" data-aos="fade-up">
 
-            <div class="glass-card skills-box">
+            <div class="glass-card skills-box" >
                 <h3>Technical Skills</h3>
-                <div class="skills-grid" id="skillsGrid"></div>
+                <div class="skills-grid" id="skillsGrid" data-aos="zoom-out-down"></div>
             </div>
 
-            <div class="glass-card tools-box">
+            <div class="glass-card tools-box" >
                 <h3>Tools & Platforms</h3>
-                <div class="tools-list" id="toolsList"></div>
+                <div class="tools-list" id="toolsList" data-aos="zoom-out-down"></div>
             </div>
 
         </div>
@@ -243,12 +248,15 @@
 
     <section class="projects-section" id="projects">
 
-        <div class="section-heading">
+        <div class="section-heading"  data-aos="flip-left">
             <h2>My Projects</h2>
             <p>A collection of things I've built and explored.</p>
         </div>
 
-        <div class="projects-grid" id="projectsGrid"></div>
+        <div class="projects-grid" id="projectsGrid" data-aos="fade-zoom-in"
+     data-aos-easing="ease-in-back"
+     data-aos-delay="300"
+     data-aos-offset="0"></div>
 
     </section>
 
@@ -257,9 +265,9 @@
 
     <section class="contact" id="contact">
 
-        <h2>Contact Me</h2>
+        <h2  data-aos="flip-left">Contact Me</h2>
 
-        <div class="contact-container">
+        <div class="contact-container" data-aos="fade-up">
 
             <form class="contact-form" id="contactForm">
 
@@ -288,18 +296,9 @@
                     </iframe>
                 </div>
 
-                <div class="social-links">
-
-                    <a href="https://github.com/n230369-Innovations"
-                        target="_blank"
-                        rel="noopener noreferrer">
-                        <img src="images/github.png" alt="GitHub">
-                    </a>
-
-                    <a href="mailto:digitaldynamic.dev@gmail.com">
-                        <img src="images/email.png" alt="Email">
-                    </a>
-
+                <div class="social">
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-solid fa-envelope"></i></a>
                 </div>
 
             </div>
@@ -324,7 +323,7 @@
         <a href="#top" class="top">↑ Back to Top</a>
 
     </footer>
-
+</main>
 
     <!-- JAVASCRIPT -->
 
@@ -332,6 +331,13 @@
     <script src="js/skillsscript.js"></script>
     <script src="js/projectscript.js"></script>
     <script src="js/contact.js"></script>
-
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration:800,
+            offset:100,
+            easing:'ease-in-out'
+        });
+    </script>
 </body>
 </html>

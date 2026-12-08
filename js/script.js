@@ -1,12 +1,5 @@
-
-// =====================================
-// 1. TIME-BASED GREETING
-// =====================================
-
 const timeWish = document.getElementById("timewish");
-
 const currentHour = new Date().getHours();
-
 if (timeWish) {
     if (currentHour < 12) {
         timeWish.innerText = "Morning";
@@ -18,14 +11,8 @@ if (timeWish) {
         timeWish.innerText = "Evening";
     }
 }
-
-
-// =====================================
-// 2. DARK / LIGHT THEME TOGGLE
-// =====================================
-
+// theme
 const themeBtn = document.getElementById("themeBtn");
-
 if (themeBtn) {
     themeBtn.addEventListener("click", function () {
 
@@ -45,22 +32,30 @@ const menuBtn = document.getElementById("menuBtn");
 const navContainer = document.getElementById("navContainer");
 
 menuBtn.addEventListener("click", function () {
-
     navContainer.classList.toggle("active");
-
     const isOpen = navContainer.classList.contains("active");
-
     menuBtn.setAttribute("aria-expanded", isOpen);
 
 });
-
-// Close menu after clicking a link
-
 document.querySelectorAll(".navcontainer a").forEach(link => {
-
     link.addEventListener("click", function () {
         navContainer.classList.remove("active");
         menuBtn.setAttribute("aria-expanded", "false");
     });
+});
+
+
+const heart = document.getElementById("openHeart");
+const intro = document.getElementById("intro");
+const website = document.getElementById("website");
+
+heart.addEventListener("click", function() {
+
+    heart.style.transform = "scale(1.5)";
+    heart.style.pointerEvents = "none";
+    setTimeout(() => {
+        intro.classList.add("hide");
+        website.classList.add("show");
+    }, 500);
 
 });
