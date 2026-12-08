@@ -1,81 +1,189 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+
+    <title>Digital Dynamic | Portfolio</title>
+
+    <!-- CSS FILES -->
     <link rel="stylesheet" href="css/format.css">
     <link rel="stylesheet" href="css/eduformat.css">
     <link rel="stylesheet" href="css/skillsedu.css">
     <link rel="stylesheet" href="css/project.css">
+    <link rel="stylesheet" href="css/contact.css">
 </head>
+
 <body>
-    <!-- ___________Header_________________ -->
-    <header>
+
+    <!-- ================= HEADER ================= -->
+
+    <header id="top">
+
         <div class="headcontainer">
+
             <h2>Digital Dynamic</h2>
-            <div class="navcontainer">
+
+            <div class="navcontainer" id="navContainer">
                 <nav>
-                    <a href="#">About</a>
-                    <a href="#">Education</a>
-                    <a href="#">Skills</a>
-                    <a href="#">Projects</a>
-                    <a href="#">Contact</a>
+                    <a href="#abt">About</a>
+                    <a href="#educ">Education</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
                 </nav>
             </div>
-            <button>Dark</button>
-        </div>
-    </header>
-    <!-- ________Hero section__________ -->
-     <section class="hero">
-        <div class="wish">
-            <div>
-                <h1>Good <span id="timewish"></span>, I am Kalpana </h1> <br>
-                <p> I'm a fascinating Frontend Developer. <br>
-                    I'm the one who want to build applications that 
-                    <br>useful to students in their daily activities. </p>
+
+            <div class="head-actions">
+
+                <button id="themeBtn">Dark</button>
+
+                <button id="menuBtn"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                    ☰
+                </button>
+
             </div>
-            <br>
-            <button>View projects</button> <button>Contact me</button>
+
         </div>
+
+    </header>
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero">
+
+        <div class="wish">
+
+            <div>
+                <h1>
+                    Good <span id="timewish"></span>, I am Kalpana
+                </h1>
+
+                <br>
+
+                <p>
+                    I'm a fascinating Frontend Developer. <br>
+                    I'm the one who want to build applications that
+                    <br>
+                    useful to students in their daily activities.
+                </p>
+            </div>
+
+            <br>
+
+            <button onclick="location.href='#projects'">
+                View projects
+            </button>
+
+            <button onclick="location.href='#contact'">
+                Contact me
+            </button>
+
+        </div>
+
         <div class="photo"></div>
-     </section>
-     <!-- About -->
-     <section class="about">
-        <title>ABOUT</title>
+
+    </section>
+
+
+    <!-- ================= ABOUT SECTION ================= -->
+
+    <section class="about" id="abt">
+
         <h1 class="abttittle">About Me</h1>
+
         <div class="abtcontainer">
+
             <div class="abtleft">
-                <h3>01/ Who Am I  ?</h3>
+
+                <h3>01/ Who Am I ?</h3>
+
                 <h2>A Curious Mind.</h2>
-                <p>A little introduction to the person behind code..</p>
+
+                <p>
+                    A little introduction to the person behind code..
+                </p>
+
                 <div>
                     <ul>
-                        <li><b>Education</b> <i>B.Tech Student</i></li>
-                        <li><b>Interest</b> <i>Web Development</i></li>
-                        <li><b>Mindset</b> <i>Creative Learner</i></li>
-                        <li><b>Focus</b> <i>Building useful apps</i></li>
+                        <li>
+                            <b>Education</b>
+                            <i>B.Tech Student</i>
+                        </li>
+
+                        <li>
+                            <b>Interest</b>
+                            <i>Web Development</i>
+                        </li>
+
+                        <li>
+                            <b>Mindset</b>
+                            <i>Creative Learner</i>
+                        </li>
+
+                        <li>
+                            <b>Focus</b>
+                            <i>Building useful apps</i>
+                        </li>
                     </ul>
                 </div>
+
             </div>
+
+
             <div class="abtright">
+
                 <h3>Things that defines me..</h3>
+
                 <ul>
-                    <li> <b>Curiosity</b> <br><i>I love exploring how things work.</i></li>
-                    <li> <b>Creativity</b> <br><i>I enjoy turning ideas into digital experiences.</i></li>
-                    <li> <b>Growth</b> <br><i>Every project is a learning opportunity.</i></li>
-                    <li> <b>Purpose</b><br> <i>I want my work to be useful to others.</i></li>
+                    <li>
+                        <b>Curiosity</b>
+                        <br>
+                        <i>I love exploring how things work.</i>
+                    </li>
+
+                    <li>
+                        <b>Creativity</b>
+                        <br>
+                        <i>I enjoy turning ideas into digital experiences.</i>
+                    </li>
+
+                    <li>
+                        <b>Growth</b>
+                        <br>
+                        <i>Every project is a learning opportunity.</i>
+                    </li>
+
+                    <li>
+                        <b>Purpose</b>
+                        <br>
+                        <i>I want my work to be useful to others.</i>
+                    </li>
                 </ul>
+
             </div>
-       </div>
-     </section>
-     <!-- Education -->
-    <section class="edu">
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= EDUCATION SECTION ================= -->
+
+    <section class="edu" id="educ">
+
         <div class="edutitle">
             <img src="images/edutit.png" alt="Education">
         </div>
+
         <div class="edutable">
+
             <table>
+
                 <thead>
                     <tr>
                         <th>Course</th>
@@ -83,7 +191,9 @@
                         <th>Year</th>
                     </tr>
                 </thead>
+
                 <tbody>
+
                     <tr>
                         <td>B.Tech CSE</td>
                         <td>RGUKT IIIT Nuzvid</td>
@@ -101,42 +211,173 @@
                         <td>AP Residential Girls School</td>
                         <td>2023</td>
                     </tr>
+
                 </tbody>
+
             </table>
+
         </div>
+
     </section>
-    <!-- Skills -->
+
+
+    <!-- ================= SKILLS SECTION ================= -->
+
     <section class="skills-section" id="skills">
+
         <div class="section-heading">
+
             <h2>Skills <span>&</span> Tools</h2>
+
             <p>Technologies and platforms I work with.</p>
+
         </div>
+
+
         <div class="skills-layout">
+
             <div class="glass-card skills-box">
+
                 <h3>Technical Skills</h3>
+
                 <div class="skills-grid" id="skillsGrid"></div>
+
             </div>
+
+
             <div class="glass-card tools-box">
+
                 <h3>Tools & Platforms</h3>
+
                 <div class="tools-list" id="toolsList"></div>
+
             </div>
+
         </div>
+
     </section>
 
-     <!-- Projects --> 
+
+    <!-- ================= PROJECTS SECTION ================= -->
+
     <section class="projects-section" id="projects">
+
         <div class="section-heading">
+
             <h2>My Projects</h2>
+
             <p>A collection of things I've built and explored.</p>
+
         </div>
+
         <div class="projects-grid" id="projectsGrid"></div>
+
     </section>
 
-    <!-- Contact -->
-      <section></section>
-    <!-- script js file -->
-     <script src="js/script.js"></script>
-     <script src="js/skillsscript.js"></script>
+
+    <!-- ================= CONTACT SECTION ================= -->
+
+    <section class="contact" id="contact">
+
+        <h2>Contact Me</h2>
+
+        <div class="contact-container">
+
+            <!-- Contact Form -->
+
+            <form class="contact-form" id="contactForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Name"
+                >
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email"
+                >
+
+                <textarea
+                    id="message"
+                    placeholder="Message"
+                    rows="4"
+                ></textarea>
+
+                <p id="error"></p>
+
+                <button type="submit">Send</button>
+
+            </form>
+
+
+            <!-- Map and Social Links -->
+
+            <div class="contact-info">
+
+                <div class="map">
+
+                    <iframe
+                        src="https://www.openstreetmap.org/export/embed.html"
+                        title="Campus"
+                        loading="lazy">
+                    </iframe>
+
+                </div>
+
+                <div class="social-links">
+
+                    <a
+                        href="https://github.com/n230369-Innovations"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        <img src="images/github.png" alt="GitHub">
+
+                    </a>
+
+                    <a href="mailto:digitaldynamic.dev@gmail.com">
+
+                        <img src="images/email.png" alt="Email">
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <p>
+            Designed by <span>Digital Dynamic</span>
+        </p>
+
+        <p class="copyright">
+            &copy; 2026 All Rights Reserved.
+        </p>
+
+        <a href="#top" class="top">
+            ↑ Back to Top
+        </a>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT FILES ================= -->
+
+    <script src="js/script.js"></script>
+    <script src="js/skillsscript.js"></script>
     <script src="js/projectscript.js"></script>
+    <script src="js/contact.js"></script>
+
 </body>
+
 </html>

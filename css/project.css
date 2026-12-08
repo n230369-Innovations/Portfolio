@@ -1,12 +1,23 @@
+/* =========================================
+   1. PROJECTS SECTION
+========================================= */
+
 .projects-section {
     padding: 65px 8%;
     background: var(--bg);
     color: var(--content);
 }
+
+
+/* =========================================
+   2. SECTION HEADING
+========================================= */
+
 .projects-section .section-heading {
     text-align: center;
     margin-bottom: 40px;
 }
+
 .projects-section .section-heading h2 {
     font-size: 32px;
     margin-bottom: 10px;
@@ -19,28 +30,41 @@
     opacity: 0.75;
 }
 
+
+/* =========================================
+   3. PROJECT GRID
+========================================= */
+
 .projects-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 24px;
 }
 
+
+/* =========================================
+   4. PROJECT CARDS
+========================================= */
+
 .project-card {
     display: flex;
     flex-direction: column;
     padding: 18px;
     border-radius: 17px;
-    background: rgba(255, 255, 255, 0.45);
-    border: 1px solid var(--bg);
+    background: var(--soft-card);
+    border: 1px solid var(--border);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-    box-shadow: 0 5px 18px rgba(103, 77, 102, 0.07);
+    box-shadow: 0 5px 18px var(--shadow);
     transition: transform 0.2s ease;
 }
 
 .project-card:hover {
     transform: translateY(-4px);
 }
+
+
+/* Project Image */
 
 .project-preview {
     width: 100%;
@@ -51,18 +75,27 @@
     margin-bottom: 18px;
 }
 
+
+/* Project Number */
+
 .project-number {
     font-size: 12px;
     letter-spacing: 1px;
     opacity: 0.65;
     margin-bottom: 12px;
 }
+
+
+/* Project Title */
+
 .project-card h3 {
     font-size: 20px;
     color: var(--content);
     margin-bottom: 10px;
 }
 
+
+/* Project Description */
 
 .project-card p {
     font-size: 14px;
@@ -71,6 +104,9 @@
     opacity: 0.85;
     margin-bottom: 22px;
 }
+
+
+/* Project Link */
 
 .project-link {
     display: inline-block;
@@ -87,18 +123,36 @@
 .project-link:hover {
     opacity: 0.65;
 }
-/* mbl */
+
+
+/* =========================================
+   5. RESPONSIVE PROJECTS
+========================================= */
+
+@media (max-width: 900px) {
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
 @media (max-width: 600px) {
+
     .projects-section {
         padding: 45px 5%;
     }
+
     .projects-section .section-heading h2 {
         font-size: 27px;
     }
+
     .projects-grid {
         grid-template-columns: 1fr;
     }
+
     .project-preview {
-        height: 200px;
+        aspect-ratio: 16 / 9;
     }
+
 }

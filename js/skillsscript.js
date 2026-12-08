@@ -1,5 +1,3 @@
-
-// TECHNICAL SKILLS ARRAY
 const skills = [
 
     {

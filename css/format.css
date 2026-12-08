@@ -1,89 +1,245 @@
-*{
+/* =========================================
+   1. GLOBAL RESET
+========================================= */
+
+* {
     box-sizing: border-box;
-    margin: 0%;
-    padding: 0%;
+    margin: 0;
+    padding: 0;
 }
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--content);
+    border-top: 0.3px solid var(--content);
+    transition: background 0.3s, color 0.3s;
+}
+
+
+/* =========================================
+   2. THEME VARIABLES
+========================================= */
+
+:root {
+
+    --bg: #EBD6DC;
+    --content: #674D66;
+    --surface: #FFFFFF;
+
+    --card: rgba(255, 255, 255, 0.72);
+    --soft-card: rgba(255, 255, 255, 0.45);
+
+    --border: #674D66;
+    --shadow: rgba(103, 77, 102, 0.07);
+
+    --footer-text: #FFFFFF;
+}
+
+body.dark-mode {
+
+    --bg: #211D25;
+    --content: #EBD6DC;
+    --surface: #342C38;
+
+    --card: #403544;
+    --soft-card: rgba(103, 77, 102, 0.25);
+
+    --border: #9D8299;
+    --shadow: rgba(0, 0, 0, 0.2);
+
+    --footer-text: #FFFFFF;
+}
+
+
+/* =========================================
+   3. SCROLLBAR
+========================================= */
+
 ::-webkit-scrollbar {
-  width: 6px;
+    width: 6px;
 }
+
 ::-webkit-scrollbar-track {
-  background-color: var(--bg);
+    background: var(--bg);
 }
+
 ::-webkit-scrollbar-thumb {
-  background-color: var(--content);
-  border-radius: 20px; 
+    background: var(--content);
+    border-radius: 20px;
 }
-:root{
-    --bg:#EBD6DC;
-    --content:#674D66;
+
+
+/* =========================================
+   4. GLOBAL TRANSITIONS
+========================================= */
+
+body,
+header,
+section,
+footer,
+button,
+a,
+input,
+textarea,
+.project-card,
+.glass-card,
+.skill-card,
+.tool-card {
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease;
 }
-body{
-    background-color:var(--bg);
-    border-top: 0.3px solid var(--content); 
-}
-header{
+
+
+/* =========================================
+   5. HEADER
+========================================= */
+
+header {
     padding: 10px;
-    margin-top:20px;
-    border:none;
-    border-bottom: 1px solid var(--content); 
+    margin-top: 20px;
+    border-bottom: 1px solid var(--content);
+    background: var(--bg);
+    position: relative;
+    z-index: 10;
 }
-.headcontainer{
+
+.headcontainer {
     display: flex;
     justify-content: space-between;
+    align-items: center;
 }
-.headcontainer h2{
+
+.headcontainer h2 {
     margin-top: -3px;
-    margin-left:10px;
+    margin-left: 10px;
 }
-.navcontainer nav{
+
+
+/* =========================================
+   6. NAVIGATION
+========================================= */
+
+.navcontainer nav {
     display: flex;
-    gap:30px;
-    margin-top: -10px;
+    gap: 30px;
 }
-nav a{
+
+nav a {
     text-decoration: none;
-    color:var(--content);
-    border:1px solid var(--content);
-    padding:10px;
-    border-radius:15px;
+    color: var(--content);
+    background: var(--surface);
+    border: 1px solid var(--content);
+    padding: 10px;
+    border-radius: 15px;
 }
-.headcontainer button{
-    color:var(--content);
-    border:1px solid var(--content);
-     padding:10px;
-    border-radius:10px;
-    margin-top: -10px;
-    margin-right:10px;
+
+nav a:hover {
+    background: var(--content);
+    color: var(--bg);
 }
-section{
+
+
+/* =========================================
+   7. HEADER BUTTONS
+========================================= */
+
+.head-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.headcontainer button {
+    color: var(--content);
+    background: var(--surface);
+    border: 1px solid var(--content);
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    font: inherit;
+}
+
+/* Hamburger hidden on desktop */
+
+#menuBtn {
+    display: none;
+}
+
+
+/* =========================================
+   8. COMMON SECTIONS
+========================================= */
+
+section {
     width: 100%;
     min-height: 100svh;
     border-bottom: 1px solid var(--content);
+    background: var(--bg);
 }
-.hero{
-    display:flex;
-    justify-content:space-around;
+
+
+/* =========================================
+   9. HERO SECTION
+========================================= */
+
+.hero {
+    display: flex;
+    justify-content: space-around;
     align-items: center;
+    padding: 40px 6%;
 }
-.photo{
-    height:18rem;
-    width:18rem;
-    border:1px solid var(--content);
-    border-radius: 14rem;
-    background-image:url('../images/img.jpeg');
+
+.wish {
+    color: var(--content);
+}
+
+.wish h1 {
+    font-size: 32px;
+}
+
+.wish p {
+    line-height: 1.7;
+}
+
+.wish button {
+    color: var(--content);
+    background: var(--surface);
+    border: 1px solid var(--content);
+    padding: 10px;
+    border-radius: 10px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.wish button:hover {
+    background: var(--content);
+    color: var(--bg);
+}
+
+
+/* Profile Photo */
+
+.photo {
+    height: 18rem;
+    width: 18rem;
+    border: 1px solid var(--content);
+    border-radius: 50%;
+    background-image: url('../images/img.jpeg');
     background-size: cover;
-    background-position:left top  5%;
+    background-position: left top 5%;
     background-repeat: no-repeat;
 }
-.wish button{
-    color:var(--content);
-    border:1px solid var(--content);
-     padding:10px;
-    border-radius:10px;
-    margin-top: -10px;
-    margin-right:10px;
-}
-/* =================== About +++++++++++++++ */
+
+
+/* =========================================
+   10. ABOUT SECTION
+========================================= */
 
 .about {
     height: auto;
@@ -96,8 +252,6 @@ section{
     margin: 20px 0 45px;
 }
 
-/* MAIN CONTAINER */
-
 .abtcontainer {
     display: flex;
     justify-content: space-between;
@@ -107,7 +261,8 @@ section{
     margin: auto;
 }
 
-/* LEFT SIDE */
+
+/* Left Side */
 
 .abtleft {
     display: flex;
@@ -115,7 +270,6 @@ section{
     gap: 12px;
     flex: 1;
 }
-
 
 .abtleft h2 {
     font-size: 27px;
@@ -131,7 +285,6 @@ section{
     padding: 5px;
     border-left: 3px solid var(--content);
     border-radius: 5px;
-
     display: flex;
     flex-direction: column;
     gap: 12px;
@@ -142,9 +295,8 @@ section{
     justify-content: space-between;
     align-items: center;
     gap: 15px;
-
-    background: rgba(255, 255, 255, 0.9);
-    border: 1px solid var(--content);
+    background: var(--card);
+    border: 1px solid var(--border);
     border-radius: 10px;
     padding: 12px;
     transition: 0.3s ease;
@@ -158,7 +310,8 @@ section{
     text-align: right;
 }
 
-/* RIGHT SIDE */
+
+/* Right Side */
 
 .abtright {
     display: flex;
@@ -177,8 +330,8 @@ section{
 
 .abtright li {
     position: relative;
-    background: rgba(255, 255, 255, 0.9);
-    border: 1px solid var(--content);
+    background: var(--card);
+    border: 1px solid var(--border);
     border-radius: 10px;
     padding: 12px 15px;
     transition: 0.3s ease;
@@ -194,11 +347,15 @@ section{
     font-weight: bold;
     color: var(--content);
 }
+
 .abtright li:hover {
     transform: translateX(-5px);
 }
 
-/* MOBILE */
+
+/* =========================================
+   11. RESPONSIVE ABOUT
+========================================= */
 
 @media screen and (max-width: 768px) {
 

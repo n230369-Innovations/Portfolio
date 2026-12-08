@@ -1,19 +1,18 @@
+/* =========================================
+   1. SKILLS SECTION
+========================================= */
 
-/* THEME COLORS */
-:root {
-    --bg: #EBD6DC;
-    --content: #674D66;
-    --white: #FFFFFF;
-}
-
-/* MAIN SECTION */
 .skills-section {
     padding: 65px 8%;
     background: var(--bg);
     color: var(--content);
 }
 
-/* SECTION HEADING */
+
+/* =========================================
+   2. SECTION HEADING
+========================================= */
+
 .section-heading {
     text-align: center;
     margin-bottom: 38px;
@@ -34,7 +33,11 @@
     opacity: 0.75;
 }
 
-/* MAIN LAYOUT */
+
+/* =========================================
+   3. SKILLS LAYOUT
+========================================= */
+
 .skills-layout {
     display: grid;
     grid-template-columns: 1.6fr 0.8fr;
@@ -42,18 +45,19 @@
     align-items: stretch;
 }
 
-/* GLASS CONTAINERS */
+
+/* =========================================
+   4. GLASS CARDS
+========================================= */
+
 .glass-card {
     padding: 26px;
     border-radius: 18px;
-
-    background: rgba(255, 255, 255, 0.38);
-    border: 1px solid var(--bg);
-
+    background: var(--soft-card);
+    border: 1px solid var(--border);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-
-    box-shadow: 0 5px 18px rgba(103, 77, 102, 0.07);
+    box-shadow: 0 5px 18px var(--shadow);
 }
 
 .glass-card h3 {
@@ -62,30 +66,28 @@
     color: var(--content);
 }
 
-/* SKILLS GRID */
+
+/* =========================================
+   5. SKILLS GRID
+========================================= */
+
 .skills-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 14px;
 }
 
-/* INDIVIDUAL SKILL CARD */
 .skill-card {
     min-height: 105px;
-
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-
     gap: 9px;
     padding: 12px 8px;
-
     border-radius: 13px;
-    background: rgba(255, 255, 255, 0.72);
-
-    border: 1px solid rgba(103, 77, 102, 0.08);
-
+    background: var(--card);
+    border: 1px solid var(--border);
     transition: transform 0.2s ease;
 }
 
@@ -105,24 +107,29 @@
     margin: 0;
 }
 
-/* LOGO FALLBACK */
+
+/* =========================================
+   6. LOGO FALLBACK
+========================================= */
+
 .logo-fallback {
     display: flex;
     align-items: center;
     justify-content: center;
-
     width: 36px;
     height: 36px;
-
     border-radius: 9px;
-    background: var(--bg);
-    color: var(--content);
-
+    background: var(--content);
+    color: var(--bg);
     font-size: 12px;
     font-weight: bold;
 }
 
-/* TOOLS LIST */
+
+/* =========================================
+   7. TOOLS LIST
+========================================= */
+
 .tools-list {
     display: flex;
     flex-direction: column;
@@ -133,15 +140,11 @@
     display: flex;
     align-items: center;
     gap: 14px;
-
     min-height: 54px;
     padding: 10px 15px;
-
     border-radius: 12px;
-    background: rgba(255, 255, 255, 0.72);
-
-    border: 1px solid rgba(103, 77, 102, 0.08);
-
+    background: var(--card);
+    border: 1px solid var(--border);
     transition: transform 0.2s ease;
 }
 
@@ -161,7 +164,22 @@
     margin: 0;
 }
 
-/* RESPONSIVE DESIGN */
+
+/* =========================================
+   8. RESPONSIVE SKILLS
+========================================= */
+
+@media (max-width: 900px) {
+
+    .skills-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
 
 @media (max-width: 600px) {
 
