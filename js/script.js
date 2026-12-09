@@ -41,5 +41,6 @@ document.querySelectorAll(".navcontainer a").forEach(link => {
     link.addEventListener("click", function () {
         navContainer.classList.remove("active");
         menuBtn.setAttribute("aria-expanded", "false");
-    });
+    }
+    )
 });
