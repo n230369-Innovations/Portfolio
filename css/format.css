@@ -127,11 +127,6 @@ header {
     color: var(--bg);
 }
 
-
-/* =========================================
-   7. HEADER BUTTONS
-========================================= */
-
 .head-actions {
     display: flex;
     align-items: center;
@@ -153,23 +148,12 @@ header {
     display: none;
 }
 
-
-/* =========================================
-   8. COMMON SECTIONS hieght is dynamic resize
-========================================= */
-
 section {
     width: 100%;
     min-height: 100svh;
     border-bottom: 1px solid var(--content);
     background: var(--bg);
 }
-
-
-/* =========================================
-   9. HERO SECTION
-========================================= */
-
 .hero {
     display: flex;
     justify-content: space-around;
@@ -203,26 +187,48 @@ section {
     background: var(--content);
     color: var(--bg);
 }
-
-
-/* Profile Photo */
-
-.photo {
+.profile {
+    display: grid;
     height: 18rem;
     width: 18rem;
     border: 1px solid var(--content);
     border-radius: 50%;
+    aspect-ratio: 1;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.photo, .ptext {
+    grid-area: 1 / 1;
+}
+
+.photo {
     background-image: url('../images/img.jpeg');
     background-size: cover;
     background-position: left top 5%;
     background-repeat: no-repeat;
+    transition: filter 0.5s;
 }
 
+.ptext {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    color: #EBD6DC;
+    opacity: 0;
+    transition: opacity 0.5s;
+    pointer-events: none;
+    background: #00000055;
+}
 
-/* =========================================
-   10. ABOUT SECTION
-========================================= */
+.profile.active .photo {
+    filter: grayscale(100%);
+}
 
+.profile.active .ptext {
+    opacity: 1;
+}
 .about {
     height: auto;
     padding: 25px 8% 60px;
@@ -242,9 +248,6 @@ section {
     max-width: 1050px;
     margin: auto;
 }
-
-
-/* Left Side */
 
 .abtleft {
     display: flex;
@@ -292,8 +295,6 @@ section {
     text-align: right;
 }
 
-
-/* Right Side */
 
 .abtright {
     display: flex;

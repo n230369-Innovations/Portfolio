@@ -44,3 +44,9 @@ document.querySelectorAll(".navcontainer a").forEach(link => {
     }
     )
 });
+// profile
+const profile = document.getElementById("profile");
+
+profile.addEventListener("click", () => {
+    profile.classList.toggle("active");
+});
