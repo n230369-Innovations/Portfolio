@@ -43,13 +43,3 @@ document.querySelectorAll(".navcontainer a").forEach(link => {
         menuBtn.setAttribute("aria-expanded", "false");
     });
 });
-
-const intro = document.getElementById("intro");
-const website = document.getElementById("website");
-
-window.addEventListener("load", () => {
-    setTimeout(() => {
-        intro.classList.add("hide");
-        website.classList.add("show");
-    }, 500);
-});
