@@ -56,7 +56,9 @@ body.dark-mode {
     background: var(--content);
     border-radius: 20px;
 }
-
+button {
+    -webkit-tap-highlight-color: transparent;
+}
 body,
 header,
 section,
@@ -158,6 +160,7 @@ header {
 
 #menuBtn {
     display: none;
+    padding:6px;
 }
 
 section {
