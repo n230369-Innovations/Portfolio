@@ -19,12 +19,11 @@ if (themeBtn) {
         document.body.classList.toggle("dark-mode");
 
         if (document.body.classList.contains("dark-mode")) {
-            themeBtn.innerText = "Light";
+            themeBtn.innerHTML = '<i class="fa-solid fa-sun"></i>';
         }
         else {
-            themeBtn.innerText = "Dark";
+            themeBtn.innerHTML = '<i class="fa-solid fa-moon"></i>';
         }
-
     });
 }
 
@@ -49,4 +48,4 @@ const profile = document.getElementById("profile");
 
 profile.addEventListener("click", () => {
     profile.classList.toggle("active");
-});
+}); 

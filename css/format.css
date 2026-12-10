@@ -417,9 +417,19 @@ section {
         width: 100%;
         text-align: center;
     }
+    #themeBtn {
+        background: transparent;
+        border: none;
+        color: var(--content);
+        font-size: 1.3rem;
+        cursor: pointer;
+        transition: transform 0.3s ease;
+    }
 
+    #themeBtn:hover {
+        transform: rotate(25deg);
+    }
 
-    /* Hero */
 
     .hero {
         flex-direction: column-reverse;
@@ -446,14 +456,18 @@ section {
         padding: 9px 12px;
         font-size: 13px;
     }
-
-    .photo {
-        width: 13rem;
-        height: 13rem;
+    .profile {
+        width: 12rem;
+        height: 12rem;
     }
 
+    .ptext h2 {
+        font-size: 1.1rem;
+    }
 
-    /* About */
+    .ptext p {
+        font-size: 0.8rem;
+    }
 
     .about {
         padding: 35px 6%;
