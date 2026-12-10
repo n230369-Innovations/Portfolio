@@ -1,3 +1,15 @@
+const text = "Dynamic";
+const typing = document.getElementById("typing");
+let index = 0;
+function typeEffect() {
+    if (index < text.length) {
+        typing.textContent += text[index];
+        index++;
+        setTimeout(typeEffect, 150);
+    }
+}
+typeEffect();
+
 const timeWish = document.getElementById("timewish");
 const currentHour = new Date().getHours();
 if (timeWish) {
@@ -49,3 +61,23 @@ const profile = document.getElementById("profile");
 profile.addEventListener("click", () => {
     profile.classList.toggle("active");
 }); 
+
+// scroll btn
+const topBtn = document.getElementById("topBtn");
+// Show button when scrolling
+window.addEventListener("scroll", () => {
+    if (window.scrollY > 300) {
+        topBtn.style.display = "block";
+    } 
+    else {
+        topBtn.style.display = "none";
+    }
+});
+// Scroll to top when clicked
+topBtn.addEventListener("click", () => {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+});

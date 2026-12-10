@@ -188,7 +188,7 @@
 @media (max-width: 600px) {
 
     .footer {
-        flex-direction: column-reverse;
+        flex-direction: column;
         padding: 22px 15px;
     }
 

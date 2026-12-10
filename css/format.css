@@ -1,5 +1,6 @@
 * {
     box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
 }
 
 html, body {
@@ -11,7 +12,16 @@ html, body {
 html {
     scroll-behavior: smooth;
 }
-
+::selection{
+    background-color: var(--content);
+    color:var(--bg)
+}
+button{
+    cursor: pointer;
+}
+button:active{
+    transform: scale(0.96);
+}
 body {
     background: var(--bg);
     color: var(--content);
@@ -56,9 +66,7 @@ body.dark-mode {
     background: var(--content);
     border-radius: 20px;
 }
-button {
-    -webkit-tap-highlight-color: transparent;
-}
+
 body,
 header,
 section,
@@ -94,10 +102,15 @@ header {
     gap: 20px;
 }
 
-.headcontainer h2 {
-    margin: 0 0 0 10px;
-    white-space: nowrap;
-    flex-shrink: 0;
+h2 {
+    font-size: 25px;
+}
+
+#typing {
+   color:var(--content);
+   display: inline-block;
+   width:7ch;
+
 }
 
 .navcontainer {
@@ -547,4 +560,27 @@ section {
         background-position: center top;
         background-size: cover;
     }
+}
+/* go to top button */
+#topBtn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    background: var(--content);
+    color: var(--bg);
+    font-size: 24px;
+
+    cursor: pointer;
+
+    display: none;
+    transition: 0.3s ease;
+}
+
+#topBtn:hover {
+    background:var(--shadow);
+    transform: translateY(-5px);
 }
