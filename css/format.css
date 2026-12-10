@@ -6,7 +6,8 @@
 html, body {
     margin: 0;
     padding: 0;
-    width: 100%;
+    width: auto;
+    overflow-x: clip;
 }
 
 html {
@@ -566,16 +567,14 @@ section {
     position: fixed;
     bottom: 30px;
     right: 30px;
-    width: 45px;
-    height: 45px;
+    width: 35px;
+    height: 35px;
     border: none;
     border-radius: 50%;
     background: var(--content);
     color: var(--bg);
     font-size: 24px;
-
     cursor: pointer;
-
     display: none;
     transition: 0.3s ease;
 }
